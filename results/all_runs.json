@@ -1,0 +1,1009 @@
+{
+  "full": {
+    "results": {
+      "best_psnr": 23.3670747756958,
+      "best_ssim": 0.8975858128070832,
+      "best_epoch": 5,
+      "epochs_done": 5,
+      "params": 433447,
+      "model": {
+        "num_units": 3,
+        "kernel_sizes": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "use_channel_attention": true,
+        "pooling": "both",
+        "use_spatial_attention": true,
+        "use_nin": true
+      },
+      "loss_terms": [
+        "l1",
+        "perc",
+        "ssim"
+      ],
+      "seed": 0
+    },
+    "config": {
+      "num_units": 3,
+      "kernel_sizes": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "use_channel_attention": true,
+      "pooling": "both",
+      "use_spatial_attention": true,
+      "use_nin": true
+    },
+    "args": {
+      "hazy_dir": "/content/data/ITS_split/train/hazy",
+      "clear_dir": "/content/data/ITS_split/train/clear",
+      "val_hazy_dir": "/content/data/ITS_split/val/hazy",
+      "val_clear_dir": "/content/data/ITS_split/val/clear",
+      "out_dir": "/content/drive/MyDrive/msaff/runs/full",
+      "epochs": 5,
+      "batch_size": 6,
+      "lr": 0.0001,
+      "lr_step": 4,
+      "crop": 256,
+      "workers": 2,
+      "val_limit": 100,
+      "seed": 0,
+      "train_limit": 0,
+      "amp": true,
+      "resume": "/content/drive/MyDrive/msaff/runs/full/last.pth",
+      "num_units": 3,
+      "no_nin": false,
+      "no_channel_attention": false,
+      "pooling": "both",
+      "kernels": "1,3,5,7",
+      "no_spatial_attention": false,
+      "loss_terms": "l1,ssim,perc"
+    },
+    "eval_sots": {
+      "n_images": 500,
+      "psnr": 21.55907075691223,
+      "ssim": 0.8948045158386231,
+      "weights": "/content/drive/MyDrive/msaff/runs/full/last.pth"
+    }
+  },
+  "full_seed1": {
+    "results": {
+      "best_psnr": 23.453124685287477,
+      "best_ssim": 0.8986740255355835,
+      "best_epoch": 5,
+      "epochs_done": 5,
+      "params": 433447,
+      "model": {
+        "num_units": 3,
+        "kernel_sizes": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "use_channel_attention": true,
+        "pooling": "both",
+        "use_spatial_attention": true,
+        "use_nin": true
+      },
+      "loss_terms": [
+        "l1",
+        "perc",
+        "ssim"
+      ],
+      "seed": 1
+    },
+    "config": {
+      "num_units": 3,
+      "kernel_sizes": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "use_channel_attention": true,
+      "pooling": "both",
+      "use_spatial_attention": true,
+      "use_nin": true
+    },
+    "args": {
+      "hazy_dir": "/content/data/ITS_split/train/hazy",
+      "clear_dir": "/content/data/ITS_split/train/clear",
+      "val_hazy_dir": "/content/data/ITS_split/val/hazy",
+      "val_clear_dir": "/content/data/ITS_split/val/clear",
+      "out_dir": "/content/drive/MyDrive/msaff/runs/full_seed1",
+      "epochs": 5,
+      "batch_size": 6,
+      "lr": 0.0001,
+      "lr_step": 4,
+      "crop": 256,
+      "workers": 2,
+      "val_limit": 100,
+      "seed": 1,
+      "train_limit": 0,
+      "amp": true,
+      "resume": null,
+      "num_units": 3,
+      "no_nin": false,
+      "no_channel_attention": false,
+      "pooling": "both",
+      "kernels": "1,3,5,7",
+      "no_spatial_attention": false,
+      "loss_terms": "l1,ssim,perc"
+    },
+    "eval_sots": {
+      "n_images": 500,
+      "psnr": 21.01859442901611,
+      "ssim": 0.8901497921943664,
+      "weights": "/content/drive/MyDrive/msaff/runs/full_seed1/last.pth"
+    }
+  },
+  "full_seed2": {
+    "results": {
+      "best_psnr": 23.50157042503357,
+      "best_ssim": 0.9017461186647415,
+      "best_epoch": 5,
+      "epochs_done": 5,
+      "params": 433447,
+      "model": {
+        "num_units": 3,
+        "kernel_sizes": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "use_channel_attention": true,
+        "pooling": "both",
+        "use_spatial_attention": true,
+        "use_nin": true
+      },
+      "loss_terms": [
+        "l1",
+        "perc",
+        "ssim"
+      ],
+      "seed": 2
+    },
+    "config": {
+      "num_units": 3,
+      "kernel_sizes": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "use_channel_attention": true,
+      "pooling": "both",
+      "use_spatial_attention": true,
+      "use_nin": true
+    },
+    "args": {
+      "hazy_dir": "/content/data/ITS_split/train/hazy",
+      "clear_dir": "/content/data/ITS_split/train/clear",
+      "val_hazy_dir": "/content/data/ITS_split/val/hazy",
+      "val_clear_dir": "/content/data/ITS_split/val/clear",
+      "out_dir": "/content/drive/MyDrive/msaff/runs/full_seed2",
+      "epochs": 5,
+      "batch_size": 6,
+      "lr": 0.0001,
+      "lr_step": 4,
+      "crop": 256,
+      "workers": 2,
+      "val_limit": 100,
+      "seed": 2,
+      "train_limit": 0,
+      "amp": true,
+      "resume": null,
+      "num_units": 3,
+      "no_nin": false,
+      "no_channel_attention": false,
+      "pooling": "both",
+      "kernels": "1,3,5,7",
+      "no_spatial_attention": false,
+      "loss_terms": "l1,ssim,perc"
+    },
+    "eval_sots": {
+      "n_images": 500,
+      "psnr": 21.783085605621338,
+      "ssim": 0.8962375853061676,
+      "weights": "/content/drive/MyDrive/msaff/runs/full_seed2/last.pth"
+    }
+  },
+  "k_1_3_5": {
+    "results": {
+      "best_psnr": 23.301529178619386,
+      "best_ssim": 0.8961775070428848,
+      "best_epoch": 5,
+      "epochs_done": 5,
+      "params": 426126,
+      "model": {
+        "num_units": 3,
+        "kernel_sizes": [
+          1,
+          3,
+          5
+        ],
+        "use_channel_attention": true,
+        "pooling": "both",
+        "use_spatial_attention": true,
+        "use_nin": true
+      },
+      "loss_terms": [
+        "l1",
+        "perc",
+        "ssim"
+      ],
+      "seed": 0
+    },
+    "config": {
+      "num_units": 3,
+      "kernel_sizes": [
+        1,
+        3,
+        5
+      ],
+      "use_channel_attention": true,
+      "pooling": "both",
+      "use_spatial_attention": true,
+      "use_nin": true
+    },
+    "args": {
+      "hazy_dir": "/content/data/ITS_split/train/hazy",
+      "clear_dir": "/content/data/ITS_split/train/clear",
+      "val_hazy_dir": "/content/data/ITS_split/val/hazy",
+      "val_clear_dir": "/content/data/ITS_split/val/clear",
+      "out_dir": "/content/drive/MyDrive/msaff/runs/k_1_3_5",
+      "epochs": 5,
+      "batch_size": 6,
+      "lr": 0.0001,
+      "lr_step": 4,
+      "crop": 256,
+      "workers": 2,
+      "val_limit": 100,
+      "seed": 0,
+      "train_limit": 0,
+      "amp": true,
+      "resume": null,
+      "num_units": 3,
+      "no_nin": false,
+      "no_channel_attention": false,
+      "pooling": "both",
+      "kernels": "1,3,5",
+      "no_spatial_attention": false,
+      "loss_terms": "l1,ssim,perc"
+    },
+    "eval_sots": {
+      "n_images": 500,
+      "psnr": 21.756246240615845,
+      "ssim": 0.8950232903957367,
+      "weights": "/content/drive/MyDrive/msaff/runs/k_1_3_5/last.pth"
+    }
+  },
+  "k_1_3_5_7_9": {
+    "results": {
+      "best_psnr": 23.403833284378052,
+      "best_ssim": 0.8955021089315415,
+      "best_epoch": 5,
+      "epochs_done": 5,
+      "params": 441024,
+      "model": {
+        "num_units": 3,
+        "kernel_sizes": [
+          1,
+          3,
+          5,
+          7,
+          9
+        ],
+        "use_channel_attention": true,
+        "pooling": "both",
+        "use_spatial_attention": true,
+        "use_nin": true
+      },
+      "loss_terms": [
+        "l1",
+        "perc",
+        "ssim"
+      ],
+      "seed": 0
+    },
+    "config": {
+      "num_units": 3,
+      "kernel_sizes": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "use_channel_attention": true,
+      "pooling": "both",
+      "use_spatial_attention": true,
+      "use_nin": true
+    },
+    "args": {
+      "hazy_dir": "/content/data/ITS_split/train/hazy",
+      "clear_dir": "/content/data/ITS_split/train/clear",
+      "val_hazy_dir": "/content/data/ITS_split/val/hazy",
+      "val_clear_dir": "/content/data/ITS_split/val/clear",
+      "out_dir": "/content/drive/MyDrive/msaff/runs/k_1_3_5_7_9",
+      "epochs": 5,
+      "batch_size": 6,
+      "lr": 0.0001,
+      "lr_step": 4,
+      "crop": 256,
+      "workers": 2,
+      "val_limit": 100,
+      "seed": 0,
+      "train_limit": 0,
+      "amp": true,
+      "resume": null,
+      "num_units": 3,
+      "no_nin": false,
+      "no_channel_attention": false,
+      "pooling": "both",
+      "kernels": "1,3,5,7,9",
+      "no_spatial_attention": false,
+      "loss_terms": "l1,ssim,perc"
+    },
+    "eval_sots": {
+      "n_images": 500,
+      "psnr": 20.941154390335083,
+      "ssim": 0.8897699109315872,
+      "weights": "/content/drive/MyDrive/msaff/runs/k_1_3_5_7_9/last.pth"
+    }
+  },
+  "k_1_3_5_7_9_11": {
+    "results": {
+      "best_psnr": 23.26624423980713,
+      "best_ssim": 0.8985168820619583,
+      "best_epoch": 5,
+      "epochs_done": 5,
+      "params": 448921,
+      "model": {
+        "num_units": 3,
+        "kernel_sizes": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11
+        ],
+        "use_channel_attention": true,
+        "pooling": "both",
+        "use_spatial_attention": true,
+        "use_nin": true
+      },
+      "loss_terms": [
+        "l1",
+        "perc",
+        "ssim"
+      ],
+      "seed": 0
+    },
+    "config": {
+      "num_units": 3,
+      "kernel_sizes": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "use_channel_attention": true,
+      "pooling": "both",
+      "use_spatial_attention": true,
+      "use_nin": true
+    },
+    "args": {
+      "hazy_dir": "/content/data/ITS_split/train/hazy",
+      "clear_dir": "/content/data/ITS_split/train/clear",
+      "val_hazy_dir": "/content/data/ITS_split/val/hazy",
+      "val_clear_dir": "/content/data/ITS_split/val/clear",
+      "out_dir": "/content/drive/MyDrive/msaff/runs/k_1_3_5_7_9_11",
+      "epochs": 5,
+      "batch_size": 6,
+      "lr": 0.0001,
+      "lr_step": 4,
+      "crop": 256,
+      "workers": 2,
+      "val_limit": 100,
+      "seed": 0,
+      "train_limit": 0,
+      "amp": true,
+      "resume": null,
+      "num_units": 3,
+      "no_nin": false,
+      "no_channel_attention": false,
+      "pooling": "both",
+      "kernels": "1,3,5,7,9,11",
+      "no_spatial_attention": false,
+      "loss_terms": "l1,ssim,perc"
+    },
+    "eval_sots": {
+      "n_images": 500,
+      "psnr": 21.606036296844483,
+      "ssim": 0.8954560775756836,
+      "weights": "/content/drive/MyDrive/msaff/runs/k_1_3_5_7_9_11/last.pth"
+    }
+  },
+  "loss_l1": {
+    "results": {
+      "best_psnr": 23.8681023979187,
+      "best_ssim": 0.855969316959381,
+      "best_epoch": 3,
+      "epochs_done": 5,
+      "params": 433447,
+      "model": {
+        "num_units": 3,
+        "kernel_sizes": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "use_channel_attention": true,
+        "pooling": "both",
+        "use_spatial_attention": true,
+        "use_nin": true
+      },
+      "loss_terms": [
+        "l1"
+      ],
+      "seed": 0
+    },
+    "config": {
+      "num_units": 3,
+      "kernel_sizes": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "use_channel_attention": true,
+      "pooling": "both",
+      "use_spatial_attention": true,
+      "use_nin": true
+    },
+    "args": {
+      "hazy_dir": "/content/data/ITS_split/train/hazy",
+      "clear_dir": "/content/data/ITS_split/train/clear",
+      "val_hazy_dir": "/content/data/ITS_split/val/hazy",
+      "val_clear_dir": "/content/data/ITS_split/val/clear",
+      "out_dir": "/content/drive/MyDrive/msaff/runs/loss_l1",
+      "epochs": 5,
+      "batch_size": 6,
+      "lr": 0.0001,
+      "lr_step": 4,
+      "crop": 256,
+      "workers": 2,
+      "val_limit": 100,
+      "seed": 0,
+      "train_limit": 0,
+      "amp": true,
+      "resume": null,
+      "num_units": 3,
+      "no_nin": false,
+      "no_channel_attention": false,
+      "pooling": "both",
+      "kernels": "1,3,5,7",
+      "no_spatial_attention": false,
+      "loss_terms": "l1"
+    },
+    "eval_sots": {
+      "n_images": 500,
+      "psnr": 23.329136024475098,
+      "ssim": 0.8901718873977661,
+      "weights": "/content/drive/MyDrive/msaff/runs/loss_l1/last.pth"
+    }
+  },
+  "loss_l2": {
+    "results": {
+      "best_psnr": 23.470212697982788,
+      "best_ssim": 0.8615708225965499,
+      "best_epoch": 5,
+      "epochs_done": 5,
+      "params": 433447,
+      "model": {
+        "num_units": 3,
+        "kernel_sizes": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "use_channel_attention": true,
+        "pooling": "both",
+        "use_spatial_attention": true,
+        "use_nin": true
+      },
+      "loss_terms": [
+        "l2"
+      ],
+      "seed": 0
+    },
+    "config": {
+      "num_units": 3,
+      "kernel_sizes": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "use_channel_attention": true,
+      "pooling": "both",
+      "use_spatial_attention": true,
+      "use_nin": true
+    },
+    "args": {
+      "hazy_dir": "/content/data/ITS_split/train/hazy",
+      "clear_dir": "/content/data/ITS_split/train/clear",
+      "val_hazy_dir": "/content/data/ITS_split/val/hazy",
+      "val_clear_dir": "/content/data/ITS_split/val/clear",
+      "out_dir": "/content/drive/MyDrive/msaff/runs/loss_l2",
+      "epochs": 5,
+      "batch_size": 6,
+      "lr": 0.0001,
+      "lr_step": 4,
+      "crop": 256,
+      "workers": 2,
+      "val_limit": 100,
+      "seed": 0,
+      "train_limit": 0,
+      "amp": true,
+      "resume": null,
+      "num_units": 3,
+      "no_nin": false,
+      "no_channel_attention": false,
+      "pooling": "both",
+      "kernels": "1,3,5,7",
+      "no_spatial_attention": false,
+      "loss_terms": "l2"
+    },
+    "eval_sots": {
+      "n_images": 500,
+      "psnr": 22.379748977661134,
+      "ssim": 0.8749268757104873,
+      "weights": "/content/drive/MyDrive/msaff/runs/loss_l2/last.pth"
+    }
+  },
+  "loss_l2_perc_ssim": {
+    "results": {
+      "best_psnr": 23.447310094833373,
+      "best_ssim": 0.89789122402668,
+      "best_epoch": 5,
+      "epochs_done": 5,
+      "params": 433447,
+      "model": {
+        "num_units": 3,
+        "kernel_sizes": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "use_channel_attention": true,
+        "pooling": "both",
+        "use_spatial_attention": true,
+        "use_nin": true
+      },
+      "loss_terms": [
+        "l2",
+        "perc",
+        "ssim"
+      ],
+      "seed": 0
+    },
+    "config": {
+      "num_units": 3,
+      "kernel_sizes": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "use_channel_attention": true,
+      "pooling": "both",
+      "use_spatial_attention": true,
+      "use_nin": true
+    },
+    "args": {
+      "hazy_dir": "/content/data/ITS_split/train/hazy",
+      "clear_dir": "/content/data/ITS_split/train/clear",
+      "val_hazy_dir": "/content/data/ITS_split/val/hazy",
+      "val_clear_dir": "/content/data/ITS_split/val/clear",
+      "out_dir": "/content/drive/MyDrive/msaff/runs/loss_l2_perc_ssim",
+      "epochs": 5,
+      "batch_size": 6,
+      "lr": 0.0001,
+      "lr_step": 4,
+      "crop": 256,
+      "workers": 2,
+      "val_limit": 100,
+      "seed": 0,
+      "train_limit": 0,
+      "amp": true,
+      "resume": null,
+      "num_units": 3,
+      "no_nin": false,
+      "no_channel_attention": false,
+      "pooling": "both",
+      "kernels": "1,3,5,7",
+      "no_spatial_attention": false,
+      "loss_terms": "l2,perc,ssim"
+    },
+    "eval_sots": {
+      "n_images": 500,
+      "psnr": 21.351749324798583,
+      "ssim": 0.8884877352714539,
+      "weights": "/content/drive/MyDrive/msaff/runs/loss_l2_perc_ssim/last.pth"
+    }
+  },
+  "loss_perc_ssim": {
+    "results": {
+      "best_psnr": 23.278434810638426,
+      "best_ssim": 0.8940348947048187,
+      "best_epoch": 5,
+      "epochs_done": 5,
+      "params": 433447,
+      "model": {
+        "num_units": 3,
+        "kernel_sizes": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "use_channel_attention": true,
+        "pooling": "both",
+        "use_spatial_attention": true,
+        "use_nin": true
+      },
+      "loss_terms": [
+        "perc",
+        "ssim"
+      ],
+      "seed": 0
+    },
+    "config": {
+      "num_units": 3,
+      "kernel_sizes": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "use_channel_attention": true,
+      "pooling": "both",
+      "use_spatial_attention": true,
+      "use_nin": true
+    },
+    "args": {
+      "hazy_dir": "/content/data/ITS_split/train/hazy",
+      "clear_dir": "/content/data/ITS_split/train/clear",
+      "val_hazy_dir": "/content/data/ITS_split/val/hazy",
+      "val_clear_dir": "/content/data/ITS_split/val/clear",
+      "out_dir": "/content/drive/MyDrive/msaff/runs/loss_perc_ssim",
+      "epochs": 5,
+      "batch_size": 6,
+      "lr": 0.0001,
+      "lr_step": 4,
+      "crop": 256,
+      "workers": 2,
+      "val_limit": 100,
+      "seed": 0,
+      "train_limit": 0,
+      "amp": true,
+      "resume": null,
+      "num_units": 3,
+      "no_nin": false,
+      "no_channel_attention": false,
+      "pooling": "both",
+      "kernels": "1,3,5,7",
+      "no_spatial_attention": false,
+      "loss_terms": "perc,ssim"
+    },
+    "eval_sots": {
+      "n_images": 500,
+      "psnr": 21.133985103607177,
+      "ssim": 0.8877068110704422,
+      "weights": "/content/drive/MyDrive/msaff/runs/loss_perc_ssim/last.pth"
+    }
+  },
+  "no_attn": {
+    "results": {
+      "best_psnr": 21.733028411865234,
+      "best_ssim": 0.8856324517726898,
+      "best_epoch": 5,
+      "epochs_done": 5,
+      "params": 280387,
+      "model": {
+        "num_units": 3,
+        "kernel_sizes": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "use_channel_attention": false,
+        "pooling": "both",
+        "use_spatial_attention": false,
+        "use_nin": true
+      },
+      "loss_terms": [
+        "l1",
+        "perc",
+        "ssim"
+      ],
+      "seed": 0
+    },
+    "config": {
+      "num_units": 3,
+      "kernel_sizes": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "use_channel_attention": false,
+      "pooling": "both",
+      "use_spatial_attention": false,
+      "use_nin": true
+    },
+    "args": {
+      "hazy_dir": "/content/data/ITS_split/train/hazy",
+      "clear_dir": "/content/data/ITS_split/train/clear",
+      "val_hazy_dir": "/content/data/ITS_split/val/hazy",
+      "val_clear_dir": "/content/data/ITS_split/val/clear",
+      "out_dir": "/content/drive/MyDrive/msaff/runs/no_attn",
+      "epochs": 5,
+      "batch_size": 6,
+      "lr": 0.0001,
+      "lr_step": 4,
+      "crop": 256,
+      "workers": 2,
+      "val_limit": 100,
+      "seed": 0,
+      "train_limit": 0,
+      "amp": true,
+      "resume": null,
+      "num_units": 3,
+      "no_nin": false,
+      "no_channel_attention": true,
+      "pooling": "both",
+      "kernels": "1,3,5,7",
+      "no_spatial_attention": true,
+      "loss_terms": "l1,ssim,perc"
+    },
+    "eval_sots": {
+      "n_images": 500,
+      "psnr": 20.08986834335327,
+      "ssim": 0.8790725810527802,
+      "weights": "/content/drive/MyDrive/msaff/runs/no_attn/last.pth"
+    }
+  },
+  "no_ca": {
+    "results": {
+      "best_psnr": 21.63138852119446,
+      "best_ssim": 0.8791527879238129,
+      "best_epoch": 5,
+      "epochs_done": 5,
+      "params": 301863,
+      "model": {
+        "num_units": 3,
+        "kernel_sizes": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "use_channel_attention": false,
+        "pooling": "both",
+        "use_spatial_attention": true,
+        "use_nin": true
+      },
+      "loss_terms": [
+        "l1",
+        "perc",
+        "ssim"
+      ],
+      "seed": 0
+    },
+    "config": {
+      "num_units": 3,
+      "kernel_sizes": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "use_channel_attention": false,
+      "pooling": "both",
+      "use_spatial_attention": true,
+      "use_nin": true
+    },
+    "args": {
+      "hazy_dir": "/content/data/ITS_split/train/hazy",
+      "clear_dir": "/content/data/ITS_split/train/clear",
+      "val_hazy_dir": "/content/data/ITS_split/val/hazy",
+      "val_clear_dir": "/content/data/ITS_split/val/clear",
+      "out_dir": "/content/drive/MyDrive/msaff/runs/no_ca",
+      "epochs": 5,
+      "batch_size": 6,
+      "lr": 0.0001,
+      "lr_step": 4,
+      "crop": 256,
+      "workers": 2,
+      "val_limit": 100,
+      "seed": 0,
+      "train_limit": 0,
+      "amp": true,
+      "resume": null,
+      "num_units": 3,
+      "no_nin": false,
+      "no_channel_attention": true,
+      "pooling": "both",
+      "kernels": "1,3,5,7",
+      "no_spatial_attention": false,
+      "loss_terms": "l1,ssim,perc"
+    },
+    "eval_sots": {
+      "n_images": 500,
+      "psnr": 19.979762376785278,
+      "ssim": 0.8752437376976013,
+      "weights": "/content/drive/MyDrive/msaff/runs/no_ca/last.pth"
+    }
+  },
+  "pool_avg": {
+    "results": {
+      "best_psnr": 22.00431673049927,
+      "best_ssim": 0.88540777862072,
+      "best_epoch": 5,
+      "epochs_done": 5,
+      "params": 367655,
+      "model": {
+        "num_units": 3,
+        "kernel_sizes": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "use_channel_attention": true,
+        "pooling": "avg",
+        "use_spatial_attention": true,
+        "use_nin": true
+      },
+      "loss_terms": [
+        "l1",
+        "perc",
+        "ssim"
+      ],
+      "seed": 0
+    },
+    "config": {
+      "num_units": 3,
+      "kernel_sizes": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "use_channel_attention": true,
+      "pooling": "avg",
+      "use_spatial_attention": true,
+      "use_nin": true
+    },
+    "args": {
+      "hazy_dir": "/content/data/ITS_split/train/hazy",
+      "clear_dir": "/content/data/ITS_split/train/clear",
+      "val_hazy_dir": "/content/data/ITS_split/val/hazy",
+      "val_clear_dir": "/content/data/ITS_split/val/clear",
+      "out_dir": "/content/drive/MyDrive/msaff/runs/pool_avg",
+      "epochs": 5,
+      "batch_size": 6,
+      "lr": 0.0001,
+      "lr_step": 4,
+      "crop": 256,
+      "workers": 2,
+      "val_limit": 100,
+      "seed": 0,
+      "train_limit": 0,
+      "amp": true,
+      "resume": null,
+      "num_units": 3,
+      "no_nin": false,
+      "no_channel_attention": false,
+      "pooling": "avg",
+      "kernels": "1,3,5,7",
+      "no_spatial_attention": false,
+      "loss_terms": "l1,ssim,perc"
+    },
+    "eval_sots": {
+      "n_images": 500,
+      "psnr": 19.764905488967894,
+      "ssim": 0.8787492408752441,
+      "weights": "/content/drive/MyDrive/msaff/runs/pool_avg/last.pth"
+    }
+  },
+  "pool_max": {
+    "results": {
+      "best_psnr": 23.576487216949463,
+      "best_ssim": 0.900030244588852,
+      "best_epoch": 5,
+      "epochs_done": 5,
+      "params": 367655,
+      "model": {
+        "num_units": 3,
+        "kernel_sizes": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "use_channel_attention": true,
+        "pooling": "max",
+        "use_spatial_attention": true,
+        "use_nin": true
+      },
+      "loss_terms": [
+        "l1",
+        "perc",
+        "ssim"
+      ],
+      "seed": 0
+    },
+    "config": {
+      "num_units": 3,
+      "kernel_sizes": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "use_channel_attention": true,
+      "pooling": "max",
+      "use_spatial_attention": true,
+      "use_nin": true
+    },
+    "args": {
+      "hazy_dir": "/content/data/ITS_split/train/hazy",
+      "clear_dir": "/content/data/ITS_split/train/clear",
+      "val_hazy_dir": "/content/data/ITS_split/val/hazy",
+      "val_clear_dir": "/content/data/ITS_split/val/clear",
+      "out_dir": "/content/drive/MyDrive/msaff/runs/pool_max",
+      "epochs": 5,
+      "batch_size": 6,
+      "lr": 0.0001,
+      "lr_step": 4,
+      "crop": 256,
+      "workers": 2,
+      "val_limit": 100,
+      "seed": 0,
+      "train_limit": 0,
+      "amp": true,
+      "resume": null,
+      "num_units": 3,
+      "no_nin": false,
+      "no_channel_attention": false,
+      "pooling": "max",
+      "kernels": "1,3,5,7",
+      "no_spatial_attention": false,
+      "loss_terms": "l1,ssim,perc"
+    },
+    "eval_sots": {
+      "n_images": 500,
+      "psnr": 20.89628553199768,
+      "ssim": 0.8913273646831512,
+      "weights": "/content/drive/MyDrive/msaff/runs/pool_max/last.pth"
+    }
+  }
+}
